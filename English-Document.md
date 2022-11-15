@@ -31,6 +31,19 @@ service nginx reload
 
 ### CloudFlare Pages
 
+1. First fork the chordetect project to your own github account
+
+2. Open cloudflare pages, click "Create Project"
+![](https://gitee.com/huangxd/imges/raw/master/pycharm/e0ocOe.png)
+
+3. Choose to connect to Git
+![](https://gitee.com/huangxd/imges/raw/master/pycharm/7OP7Wd.png)
+
+4. Select your chordetect repository
+
+5. Traditional static pages, just click save and deploy
+![](https://gitee.com/huangxd/imges/raw/master/pycharm/CpPKTC.png)
+
 ## Bluetooth MIDI device connection tutorial
 
 ### Windows
