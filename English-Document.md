@@ -54,7 +54,7 @@ service nginx reload
 - [midiberry](https://apps.microsoft.com/store/detail/midiberry/9N39720H2M05)
 - [LoopMIDI](https://www.tobias-erichsen.de/software/loopmidi.html)
 
-1. Let your Windows10 system connect to bluetooth midi devices. Open "Devices" in "Computer Settings" of Windows 10, click "+Add Bluetooth or other devices", as shown below
+1. Let your Windows10 system connect to bluetooth midi devices. Open "Devices" in "Computer Settings" of Windows 10, click "+Add Bluetooth or other devices", as shown below<br>
 ![](https://gitee.com/huangxd/imges/raw/master/pycharm/ZMcRGx.png)
 
 2. Click "Bluetooth", after entering, click "DOREMiDi" to connect to the Bluetooth MIDI device<br>
