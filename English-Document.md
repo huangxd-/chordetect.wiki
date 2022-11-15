@@ -46,7 +46,32 @@ service nginx reload
 
 ## Bluetooth MIDI device connection tutorial
 
-### Windows
+`Wired connection method: Connect the MIDI device to the browser device to directly identify the MIDI device. If it is a Bluetooth device, please refer to the methods at each device below`
+
+### Windows10
+
+`Download the two software in advance`
+- [midiberry](https://apps.microsoft.com/store/detail/midiberry/9N39720H2M05)
+- [LoopMIDI](https://www.tobias-erichsen.de/software/loopmidi.html)
+
+1. Let your Windows10 system connect to bluetooth midi devices. Open "Devices" in "Computer Settings" of Windows 10, click "+Add Bluetooth or other devices", as shown below
+![](https://gitee.com/huangxd/imges/raw/master/pycharm/ZMcRGx.png)
+
+2. Click "Bluetooth", after entering, click "DOREMiDi" to connect to the Bluetooth MIDI device<br>
+![](https://gitee.com/huangxd/imges/raw/master/pycharm/qgqFvf.png) <br>
+![](https://gitee.com/huangxd/imges/raw/master/pycharm/YvSPOe.png) <br>
+![](https://gitee.com/huangxd/imges/raw/master/pycharm/MUIahc.png) <br>
+`Now the computer system is successfully connected to the Bluetooth MIDI, but the connection is still not working, because although the system is connected to this device, it does not know that it is a MIDI device`
+3. Double-click to open the newly downloaded "midiberry", and the following interface will appear after opening and running<br>
+![](https://gitee.com/huangxd/imges/raw/master/pycharm/FqU29x.png) <br>
+![](https://gitee.com/huangxd/imges/raw/master/pycharm/BP8ftL.png)
+
+4. Open the virtual MIDI device software "loopMIDI" to generate a virtual MIDI entry "loopMIDI Port"; then select "DOREMiDi" (Bluetooth MIDI device) in the INPUT and select "loopMIDI Port" in the OUTPUT, so that the signal from the Bluetooth MIDI Mapped to the loopMIDI Port; similarly, you can select "loopMIDI Port" in the INPUT, and select "DOREMiDi" (Bluetooth MIDI device) in the OUTPUT, so that the MIDI signal of the computer is output to the Bluetooth MIDI<br>
+![](https://gitee.com/huangxd/imges/raw/master/pycharm/f4nXZs.png)
+![](https://gitee.com/huangxd/imges/raw/master/pycharm/uIgIcQ.png)
+
+5. Finally, open chordetect, select "loopMIDI Port" as input/output, and you can use it
+![](https://gitee.com/huangxd/imges/raw/master/pycharm/HEmBwn.png)
 
 ### Mac
 
