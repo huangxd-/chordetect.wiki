@@ -58,8 +58,8 @@ service nginx reload
 ![](https://gitee.com/huangxd/imges/raw/master/pycharm/ZMcRGx.png)
 
 2. Click "Bluetooth", after entering, click "DOREMiDi" to connect to the Bluetooth MIDI device<br>
-![](https://gitee.com/huangxd/imges/raw/master/pycharm/qgqFvf.png) <br>
-![](https://gitee.com/huangxd/imges/raw/master/pycharm/YvSPOe.png) <br>
+![](https://gitee.com/huangxd/imges/raw/master/pycharm/z0yPzZ.png) <br>
+![](https://gitee.com/huangxd/imges/raw/master/pycharm/THKDYV.png) <br>
 ![](https://gitee.com/huangxd/imges/raw/master/pycharm/MUIahc.png) <br>
 `Now the computer system is successfully connected to the Bluetooth MIDI, but the connection is still not working, because although the system is connected to this device, it does not know that it is a MIDI device`
 3. Double-click to open the newly downloaded "midiberry", and the following interface will appear after opening and running<br>
