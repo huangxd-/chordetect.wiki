@@ -75,6 +75,21 @@ service nginx reload
 
 ### Mac
 
+1. Download software [M2B Connect](https://apps.apple.com/cn/app/m2b-connect/id1492802306)
+![](https://gitee.com/huangxd/imges/raw/master/pycharm/9DE3B12A-8DF0-4B12-BBA6-472CEEC83C31.png)
+   
+2. Open the Bluetooth MIDI configuration of M2B Connect
+![](https://gitee.com/huangxd/imges/raw/master/pycharm/8DE18B2C-F3E4-47C0-847C-4D727A85A8BE.png)
+
+3. Connect the corresponding MIDI device
+![](https://gitee.com/huangxd/imges/raw/master/pycharm/7823E12F-0EF4-4857-90D5-BD3F4CD395E8.png)
+
+4. Please do not use Safari browser to open chordetect, due to security reasons, Safari has closed the Web MIDI API
+![](https://gitee.com/huangxd/imges/raw/master/pycharm/49BD1B4F-BBCD-411D-A941-C450F0A068E7.png)
+
+5. Use Chrome browser to open chordetect, it can be used normally (please test other browsers by yourself)
+![](https://gitee.com/huangxd/imges/raw/master/pycharm/9581061E-84DA-487C-9D2C-C574C0DB7736.png)
+
 ### iOS
 
 ### Android
