@@ -75,7 +75,7 @@ service nginx reload
 
 ### Mac
 
-1. Download software [M2B Connect](https://apps.apple.com/cn/app/m2b-connect/id1492802306)
+1. Download software [M2B Connect](https://apps.apple.com/us/app/m2b-connect/id1492802306)
 ![](https://gitee.com/huangxd/imges/raw/master/pycharm/9DE3B12A-8DF0-4B12-BBA6-472CEEC83C31.png)
    
 2. Open the Bluetooth MIDI configuration of M2B Connect
@@ -91,6 +91,21 @@ service nginx reload
 ![](https://gitee.com/huangxd/imges/raw/master/pycharm/9581061E-84DA-487C-9D2C-C574C0DB7736.png)
 
 ### iOS
+
+1. iOS is the same as Mac, Safari closes the Web MIDI API, so please don't use Safari to open chordetect
+
+2. Download App [Web MIDI Browser](https://apps.apple.com/us/app/web-midi-browser/id953846217) <br>
+![](https://gitee.com/huangxd/imges/raw/master/pycharm/kPhJyR.png)
+
+3. Open the Web MIDI Browser, select the "Settings" button in the lower right corner
+![](https://gitee.com/huangxd/imges/raw/master/pycharm/648C6B7D-0289-4B51-96C2-8A888ECB8E7B.jpeg)
+
+4. Click Setup Bluetooth MIDI Central, select the MIDI device to connect
+![](https://gitee.com/huangxd/imges/raw/master/pycharm/AF6270F4-E9EE-4A5E-9C6C-3F8F77D404ED.jpeg)
+
+5. Open or refresh the chordetect page, click Settings, select Bluetooth to connect
+![](https://gitee.com/huangxd/imges/raw/master/pycharm/76BC22B6-2131-457D-9CD3-618034B5BB67.jpeg)
+![](https://gitee.com/huangxd/imges/raw/master/pycharm/69A99DD1-7E38-45BE-A677-D0C5A186A5E0.jpeg)
 
 ### Android
 
