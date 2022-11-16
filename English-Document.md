@@ -94,7 +94,7 @@ service nginx reload
 
 1. iOS is the same as Mac, Safari closes the Web MIDI API, so please don't use Safari to open chordetect
 
-2. Download App [Web MIDI Browser](https://apps.apple.com/us/app/web-midi-browser/id953846217) <br>
+2. Download APP [Web MIDI Browser](https://apps.apple.com/us/app/web-midi-browser/id953846217) <br>
 ![](https://gitee.com/huangxd/imges/raw/master/pycharm/kPhJyR.png)
 
 3. Open the Web MIDI Browser, select the "Settings" button in the lower right corner
@@ -108,6 +108,23 @@ service nginx reload
 ![](https://gitee.com/huangxd/imges/raw/master/pycharm/69A99DD1-7E38-45BE-A677-D0C5A186A5E0.jpeg)
 
 ### Android
+
+1. Download APP [MIDI BLE Connect](https://apkpure.com/midi-ble-connect/com.mobileer.example.midibtlepairing) 或在其他应用市场搜索 <br>
+![](https://gitee.com/huangxd/imges/raw/master/pycharm/ZoSyHO.png)
+
+2. Turn on Bluetooth and location at the same time
+
+3. Open "MIDI BLE Connect" APP <br>
+![](https://gitee.com/huangxd/imges/raw/master/pycharm/IMG_20221116_205330.png)
+
+4. Click "BLUETOOTH SCAN" <br>
+![](https://gitee.com/huangxd/imges/raw/master/pycharm/IMG_20221116_205348.png)
+
+5. Select Bluetooth MIDI Device <br>
+![](https://gitee.com/huangxd/imges/raw/master/pycharm/IMG_20221116_205504.png)
+
+6. Open chordetect in the browser, click Settings, select the Bluetooth MIDI device to connect
+![](https://gitee.com/huangxd/imges/raw/master/pycharm/IMG_20221116_205533.png)
 
 ## Using instructional videos
 
