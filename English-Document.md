@@ -125,6 +125,3 @@ service nginx reload
 
 6. Open chordetect in the browser, click Settings, select the Bluetooth MIDI device to connect
 ![](https://gitee.com/huangxd/imges/raw/master/pycharm/IMG_20221116_205533.png)
-
-## Using instructional videos
-
